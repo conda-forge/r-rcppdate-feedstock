@@ -1,4 +1,4 @@
-{% set version = "0.0.8" %}
+{% set version = "0.0.9" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/RcppDate_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/RcppDate/RcppDate_{{ version }}.tar.gz
-  sha256: c1f50959161b70800f18233f3fe98e9ae9049e31200911c3fdf165afb2bce919
+  sha256: 1f2c069101faad38e7f2d0713e8047339923b21708959455fdf4bcb4c811ac5b
 
 build:
   number: 0
